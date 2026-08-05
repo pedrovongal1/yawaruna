@@ -1,0 +1,56 @@
+[
+  {
+    "id": "kur-001",
+    "name": "Kuripe Verde e Laranja",
+    "category": "Kuripes",
+    "price": 140,
+    "image": "/products/kur-001.jpg",
+    "tag": "Novidade",
+    "description": "Kuripe artesanal em bambu, linhas enceradas verde e laranja, cristal."
+  },
+  {
+    "id": "kur-002",
+    "name": "Kuripe Cianita Azul",
+    "category": "Kuripes",
+    "price": 140,
+    "image": "/products/kur-002.jpg",
+    "tag": null,
+    "description": "Kuripe artesanal em bambu, linha encerada azul, linha metalizada prateada e cianita azul (espada de São Miguel)."
+  },
+  {
+    "id": "kur-003",
+    "name": "Kuripe Selenita",
+    "category": "Kuripes",
+    "price": 140,
+    "image": "/products/kur-003.jpg",
+    "tag": null,
+    "description": "Kuripe artesanal em bambu, linha encerada preta e branca, selenita."
+  },
+  {
+    "id": "kur-004",
+    "name": "Kuripe Quartzo Lemuriano",
+    "category": "Kuripes",
+    "price": 140,
+    "image": "/products/kur-004.jpg",
+    "tag": "Mais Vendido",
+    "description": "Kuripe artesanal em bambu, linhas enceradas verde e vinho, linha metalizada prateada e quartzo lemuriano."
+  },
+  {
+    "id": "kur-005",
+    "name": "Kuripe Saída Dupla Exu",
+    "category": "Kuripes",
+    "price": 160,
+    "image": "/products/kur-005.jpg",
+    "tag": "Novidade",
+    "description": "Kuripe saída dupla artesanal na força de Exu, com linhas enceradas vermelha e preta e cartola de Exu."
+  },
+  {
+    "id": "pau-001",
+    "name": "Pau Falante Ogum e Shiva",
+    "category": "Outros",
+    "price": 280,
+    "image": "/products/pau-001.jpg",
+    "tag": null,
+    "description": "Pau falante na força de Pai Ogum e Shiva, com penas de Falcão e cristal citrino."
+  }
+]

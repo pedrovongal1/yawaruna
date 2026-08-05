@@ -1,0 +1,101 @@
+@import "tailwindcss";
+
+:root {
+  --background: #0d1410;
+  --foreground: #e8efe9;
+  --bg: #0d1410;
+  --bg-elevated: #152019;
+  --ink: #e8efe9;
+  --muted-ink: #a8b8ac;
+  --muted: #7a8f7e;
+  --border: #2a3d30;
+  --panel: #1a2820;
+  --leaf: #3a5f41;
+  --leaf-soft: #2d4739;
+  --leaf-bright: #6f9b72;
+  --whatsapp: #25d366;
+  --whatsapp-hover: #1ebe57;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-body);
+  --font-display: var(--font-display);
+}
+
+body {
+  background:
+    radial-gradient(ellipse 70% 45% at 15% -5%, rgba(58, 95, 65, 0.28) 0%, transparent 55%),
+    radial-gradient(ellipse 50% 35% at 95% 10%, rgba(26, 40, 32, 0.9) 0%, transparent 50%),
+    var(--bg);
+  color: var(--ink);
+  font-family: var(--font-body), system-ui, sans-serif;
+}
+
+.font-display {
+  font-family: var(--font-display), Georgia, serif;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+}
+
+.scrollbar-hide {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}
+
+@keyframes fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes soft-glow {
+  0%,
+  100% {
+    opacity: 0.45;
+  }
+  50% {
+    opacity: 0.75;
+  }
+}
+
+.animate-fade-up {
+  animation: fade-up 0.7s ease-out both;
+}
+
+.animate-soft-glow {
+  animation: soft-glow 6s ease-in-out infinite;
+}
+
+.animation-delay-100 {
+  animation-delay: 100ms;
+}
+
+.animation-delay-200 {
+  animation-delay: 200ms;
+}
+
+.animation-delay-300 {
+  animation-delay: 300ms;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-fade-up,
+  .animate-soft-glow {
+    animation: none;
+  }
+
+  .group:hover img {
+    transform: none;
+  }
+}
